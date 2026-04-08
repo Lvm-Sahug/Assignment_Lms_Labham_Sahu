@@ -1,2 +1,3 @@
-# Assignment_Lms_Labham_Sahu
-This repository is for LMS  Assignment purpose.
+
+# My Project
+This repository contains the source code for My Project, a simple application to demonstrate GIT usage.
